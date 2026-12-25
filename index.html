@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="周鈺臻（Jenny鈺臻）個人網站：AI 教學、LINE 貼圖、AI 分身與智能體應用、儒道經典與品格教育。">
+  <title>周鈺臻 Jenny鈺臻｜5G數位魔法師</title>
+  <style>
+    :root {
+      --ink: #1f2a2e;
+      --muted: #5d6b70;
+      --paper: #fbf8f1;
+      --card: #ffffff;
+      --teal: #14635d;
+      --gold: #b78a3b;
+      --line: #e5dcc9;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.75;
+    }
+    a { color: var(--teal); }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(251, 248, 241, .94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(10px);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 20px; padding: 16px 0;
+    }
+    .brand { font-weight: 800; letter-spacing: .04em; }
+    .brand span { color: var(--gold); }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: var(--ink); text-decoration: none; font-size: 15px; }
+    nav a:hover { color: var(--teal); }
+    .hero { padding: 88px 0 72px; }
+    .eyebrow {
+      color: var(--teal); font-weight: 700; letter-spacing: .18em;
+      font-size: 14px; margin: 0 0 18px;
+    }
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.12; margin: 0 0 20px; letter-spacing: .02em;
+    }
+    h1 small {
+      display: block; font-size: clamp(22px, 3.4vw, 34px);
+      color: var(--gold); margin-top: 14px; font-weight: 700;
+    }
+    .lead { font-size: clamp(18px, 2.4vw, 23px); color: var(--muted); max-width: 760px; margin: 0; }
+    .roles {
+      display: flex; flex-wrap: wrap; gap: 10px; margin-top: 32px; padding: 0; list-style: none;
+    }
+    .roles li {
+      border: 1px solid var(--line); background: var(--card);
+      border-radius: 999px; padding: 8px 16px; font-size: 15px;
+    }
+    section { padding: 64px 0; }
+    section.alt { background: #f3eee2; border-block: 1px solid var(--line); }
+    h2 { font-size: clamp(30px, 4vw, 44px); line-height: 1.25; margin: 0 0 16px; }
+    .section-intro { color: var(--muted); max-width: 780px; margin: 0 0 34px; font-size: 18px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 20px; padding: 28px;
+    }
+    .card h3 { margin: 0 0 10px; font-size: 21px; color: var(--teal); }
+    .card p { margin: 0; color: var(--muted); }
+    .values {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: center;
+    }
+    .value {
+      padding: 30px 20px; border-top: 3px solid var(--gold); background: var(--card);
+      border-radius: 0 0 18px 18px;
+    }
+    .value strong { display: block; font-size: 26px; margin-bottom: 8px; }
+    .value span { color: var(--muted); }
+    .contact {
+      background: var(--teal); color: #fff; border-radius: 26px; padding: clamp(30px, 5vw, 54px);
+    }
+    .contact h2 { color: #fff; }
+    .contact p { color: #d9ece9; max-width: 720px; margin: 0; font-size: 18px; }
+    footer { padding: 36px 0 48px; color: var(--muted); font-size: 14px; }
+    @media (max-width: 820px) {
+      .grid, .values { grid-template-columns: 1fr; }
+      .nav { align-items: flex-start; flex-direction: column; }
+      .hero { padding: 58px 0 48px; }
+      section { padding: 48px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">周鈺臻 <span>Jenny鈺臻</span></div>
+      <nav aria-label="主要導覽">
+        <a href="#about">關於我</a>
+        <a href="#teaching">教學與服務</a>
+        <a href="#values">理念</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <p class="eyebrow">極善AI靈性商學院</p>
+      <h1>周鈺臻<small>Jenny鈺臻｜5G數位魔法師</small></h1>
+      <p class="lead">把 AI 工具變成每個人都能上手的日常能力，也把儒道經典的智慧落實在生活、教學與創業之中。</p>
+      <ul class="roles">
+        <li>5G 數位魔法學院副院長及 AI 講師</li>
+        <li>中華儒道研究協會理事</li>
+        <li>臻好康團購網主理人</li>
+        <li>新世界健康事業股份有限公司教育長</li>
+      </ul>
+    </div>
+
+    <section class="alt" id="about">
+      <div class="wrap">
+        <h2>關於我</h2>
+        <p class="section-intro">我在台灣授課及辦理活動，主要陪伴中高齡學員、創業者與企業主，從手機實作開始，逐步建立 AI 分身、智能體與個人品牌內容。教學重視因材施教，讓學員不只聽懂，也能親手完成、直接應用。</p>
+        <div class="grid">
+          <article class="card">
+            <h3>AI 教學</h3>
+            <p>AI 趨勢、手機實作、內容製作與數位工具應用，以清楚步驟陪伴學員完成作品。</p>
+          </article>
+          <article class="card">
+            <h3>創作與品牌</h3>
+            <p>Q 版人物、LINE 貼圖、短影音與 AI 分身，讓個人特色成為可分享的品牌資產。</p>
+          </article>
+          <article class="card">
+            <h3>儒道教育</h3>
+            <p>透過經典解讀、生活實作與品格教育，推廣儒道文化與知行合一的精神。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="teaching">
+      <div class="wrap">
+        <h2>教學與服務</h2>
+        <p class="section-intro">課程與服務以實作、完成作品與實際應用為核心，適合個人學習、社群團體與企業教育訓練。</p>
+        <div class="grid">
+          <article class="card">
+            <h3>AI 趨勢與手機實作</h3>
+            <p>從日常工具出發，學會用手機完成文案、圖片、簡報與影音內容。</p>
+          </article>
+          <article class="card">
+            <h3>LINE 貼圖與 AI 分身</h3>
+            <p>建立專屬角色與貼圖，發展個人 IP、社群內容與數位分身。</p>
+          </article>
+          <article class="card">
+            <h3>智能體應用</h3>
+            <p>把備課、企劃、行銷與營運流程整理成可重複使用的智能工作方法。</p>
+          </article>
+          <article class="card">
+            <h3>儒道經典課程</h3>
+            <p>研讀四書五經、《道德經》、《心經》與《六祖壇經》，連結現代生活。</p>
+          </article>
+          <article class="card">
+            <h3>企業教育訓練</h3>
+            <p>依組織需求規劃教育訓練、制度說明與 AI 應用導入課程。</p>
+          </article>
+          <article class="card">
+            <h3>團購與社群營運</h3>
+            <p>商品上架、價目表、促銷活動與官方 LINE 訂單流程的實務經驗。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="values">
+      <div class="wrap">
+        <h2>教學理念</h2>
+        <p class="section-intro">科技可以加速做事，品格決定方向。學習的價值，在於把知道的道理做進生活裡。</p>
+        <div class="values">
+          <div class="value"><strong>知行合一</strong><span>學了就用，做了再修</span></div>
+          <div class="value"><strong>以德為首</strong><span>先立品格，再談成果</span></div>
+          <div class="value"><strong>因材施教</strong><span>依每個人的步調陪伴成長</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <h2>聯絡與合作</h2>
+          <p>課程邀約、企業訓練與合作洽談，歡迎透過既有的 LINE、Facebook、Instagram 或 YouTube 管道聯繫。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 周鈺臻 Jenny鈺臻｜極善AI靈性商學院</div>
+  </footer>
+</body>
+</html>
